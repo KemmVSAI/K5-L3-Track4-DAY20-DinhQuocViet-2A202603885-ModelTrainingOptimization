@@ -1,0 +1,15 @@
+{
+ "rule": "f1",
+ "target": null,
+ "chosen": {
+  "conf": 0.1902,
+  "precision": 0.4426,
+  "recall": 0.2811
+ },
+ "library_default_0.25": {
+  "conf": 0.2503,
+  "precision": 0.5332,
+  "recall": 0.2422
+ },
+ "target_met": true
+}
